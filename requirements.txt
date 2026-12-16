@@ -1,0 +1,10 @@
+
+streamlit==1.68.0
+ultralytics==8.4.241
+opencv-python-headless
+Pillow
+numpy
+pandas
+folium
+streamlit-folium
+piexif
